@@ -57,8 +57,14 @@
 
 		.grid-gallery {
 			display: grid;
-			grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+			grid-template-columns: repeat(4, 1fr);
 			gap: 30px;
+		}
+
+		@media (max-width: 1100px) {
+			.grid-gallery {
+				grid-template-columns: repeat(2, 1fr);
+			}
 		}
 
 		.inscription-card {
@@ -188,19 +194,6 @@
 		<div class="grid-gallery">
 			<div class="inscription-card">
 				<iframe class="inscription-frame"
-					src="https://ordfs.network/content/082797b01c2b6d67ff71c096b36adffd50a9fa70816275a8f24d7a2f5747703b_0"
-					loading="lazy">
-				</iframe>
-				<div class="card-info">
-					<div class="card-title">Pixel Genesis</div>
-					<a href="https://3dordi.io/collection/0fd5f1dffa6ec8091b3391fa890e746bb7e0080fcb81669511a74c33b6c8b6d0_0"
-						class="card-collection">Beautiful Annihilation</a>
-					<div class="card-description">6 Interactive Sound Art Collection. (Music from RECORDINALS by SMART SOY). These 3D generative arts can be manipulated, and the art can be awakened by turning on the sound button. Find Beauty in Annihilation.</div>
-				</div>
-			</div>
-
-			<div class="inscription-card">
-				<iframe class="inscription-frame"
 					src="https://ordfs.network/content/3de5ccf1769f120d72ad2175b37e2bf5276c82c02785ae59bfc1920927538e2d_0"
 					loading="lazy">
 				</iframe>
@@ -209,6 +202,19 @@
 					<a href="https://3dordi.io/collection/5a5d49ce66b9e0b5912168e7ff87b875ce5180b26c7d0fb6cc6e980dd746cf4a_0"
 						class="card-collection">Harmonic Orbit</a>
 					<div class="card-description">This interactive artwork plays a different piece of music for every block, drawn from its BSV block hash. Blocks carved into the past, blocks born just now, blocks yet unseen. As long as the chain continues, new sounds will keep being born. This is a gate that connects the past, the present, and the future — and you.</div>
+				</div>
+			</div>
+
+			<div class="inscription-card">
+				<iframe class="inscription-frame"
+					src="https://ordfs.network/content/082797b01c2b6d67ff71c096b36adffd50a9fa70816275a8f24d7a2f5747703b_0"
+					loading="lazy">
+				</iframe>
+				<div class="card-info">
+					<div class="card-title">Pixel Genesis</div>
+					<a href="https://3dordi.io/collection/0fd5f1dffa6ec8091b3391fa890e746bb7e0080fcb81669511a74c33b6c8b6d0_0"
+						class="card-collection">Beautiful Annihilation</a>
+					<div class="card-description">6 Interactive Sound Art Collection. (Music from RECORDINALS by SMART SOY). These 3D generative arts can be manipulated, and the art can be awakened by turning on the sound button. Find Beauty in Annihilation.</div>
 				</div>
 			</div>
 
